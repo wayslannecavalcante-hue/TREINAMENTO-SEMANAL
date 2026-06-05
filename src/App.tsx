@@ -204,19 +204,19 @@ function OutroSlide({ slide, theme }: { slide: SlideData; theme: Theme }) {
           initial={{ opacity: 0, scale: 0.5 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.7, type: "spring", bounce: 0.4, delay: 0.2 }}
-          className={`flex justify-center mb-8 md:mb-10 ${theme.textAccent} drop-shadow-[0_0_25px_rgba(254,223,0,0.5)]`}
+          className={`flex justify-center mb-6 md:mb-8 ${theme.textAccent} drop-shadow-[0_0_25px_rgba(254,223,0,0.5)]`}
         >
-          <div className={`p-6 md:p-8 bg-gradient-to-br ${theme.iconBg} rounded-[1.5rem] md:rounded-[2rem] text-white shadow-xl border border-white/20`}>
-            <Trophy className="w-16 h-16 md:w-24 md:h-24 lg:w-32 lg:h-32" />
+          <div className={`p-5 md:p-6 lg:p-8 bg-gradient-to-br ${theme.iconBg} rounded-[1.5rem] md:rounded-[2rem] text-white shadow-xl border border-white/20`}>
+            <Trophy className="w-16 h-16 md:w-20 md:h-20 lg:w-24 lg:h-24" />
           </div>
         </motion.div>
 
-        <h1 className={`text-4xl md:text-6xl lg:text-7xl font-black ${theme.textAccent} mb-6 md:mb-8 uppercase tracking-tight leading-none drop-shadow-sm`}>
+        <h1 className={`text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black ${theme.textAccent} mb-4 md:mb-6 uppercase tracking-tight leading-tight drop-shadow-sm`}>
           {slide.title}
         </h1>
         
         {slide.subtitle && (
-          <h2 className={`text-lg sm:text-2xl md:text-3xl ${theme.textMain} mb-8 md:mb-10 font-bold opacity-90`}>
+          <h2 className={`text-lg sm:text-xl md:text-2xl lg:text-3xl ${theme.textMain} mb-6 md:mb-8 font-bold opacity-90`}>
             {slide.subtitle}
           </h2>
         )}
@@ -319,10 +319,12 @@ export default function App() {
             animate="center"
             exit="exit"
             transition={{ type: "spring", stiffness: 300, damping: 30 }}
-            className="absolute inset-0 w-full h-full overflow-y-auto overflow-x-hidden flex flex-col pointer-events-auto"
+            className="absolute inset-0 w-full h-full overflow-y-auto overflow-x-hidden pointer-events-auto"
           >
-            <div className="w-full min-h-full flex items-center justify-center p-4 sm:p-6 md:p-8 lg:p-12">
-              {renderSlideContent()}
+            <div className="w-full min-h-full flex flex-col p-4 sm:p-6 md:p-8 lg:p-10">
+              <div className="m-auto w-full flex-shrink-0">
+                {renderSlideContent()}
+              </div>
             </div>
           </motion.div>
         </AnimatePresence>
