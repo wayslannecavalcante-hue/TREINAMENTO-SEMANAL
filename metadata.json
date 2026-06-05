@@ -1,0 +1,6 @@
+{
+  "name": "Pitch Deck Comercial - Copa do Mundo",
+  "description": "Apresentação para equipe de vendas com ações de marketing pontuais para atrair clientes à loja física durante a Copa do Mundo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
